@@ -1,0 +1,1 @@
+tar -cvzf startup.tar.gz startup.sh
