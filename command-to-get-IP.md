@@ -1,0 +1,1 @@
+echo $ldapid | awk '{print $11}'
